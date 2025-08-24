@@ -1,0 +1,133 @@
+[
+    {
+      "id": 1,
+      "name": "Maths",
+      "time": 2,
+      "effects": {
+        "knowledge": 5,
+        "career": 3,
+        "happiness": 1
+      }
+    },
+    {
+      "id": 2,
+      "name": "Intern work",
+      "time": 4,
+      "effects": {
+        "knowledge": 3,
+        "career": 6,
+        "happiness": -2
+      }
+    },
+    {
+      "id": 3,
+      "name": "Dancing",
+      "time": 1,
+      "effects": {
+        "knowledge": 0,
+        "career": 0,
+        "happiness": 4
+      }
+    },
+    {
+      "id": 4,
+      "name": "Cooking",
+      "time": 1,
+      "effects": {
+        "knowledge": 1,
+        "career": 0,
+        "happiness": 3
+      }
+    },
+    {
+      "id": 5,
+      "name": "Gaming",
+      "time": 2,
+      "effects": {
+        "knowledge": 0,
+        "career": -1,
+        "happiness": 5
+      }
+    },
+    {
+      "id": 6,
+      "name": "Travelling",
+      "time": 4,
+      "effects": {
+        "knowledge": 2,
+        "career": 0,
+        "happiness": 5
+      }
+    },
+    {
+      "id": 7,
+      "name": "Curiosity learning",
+      "time": 2,
+      "effects": {
+        "knowledge": 4,
+        "career": 1,
+        "happiness": 2
+      }
+    },
+    {
+      "id": 8,
+      "name": "Other subjects learning",
+      "time": 2,
+      "effects": {
+        "knowledge": 4,
+        "career": 2,
+        "happiness": 1
+      }
+    },
+    {
+      "id": 9,
+      "name": "AI learning",
+      "time": 2,
+      "effects": {
+        "knowledge": 5,
+        "career": 4,
+        "happiness": 2
+      }
+    },
+    {
+      "id": 10,
+      "name": "AI research paper work",
+      "time": 3,
+      "effects": {
+        "knowledge": 6,
+        "career": 7,
+        "happiness": -2
+      }
+    },
+    {
+      "id": 11,
+      "name": "Project making",
+      "time": 3,
+      "effects": {
+        "knowledge": 6,
+        "career": 5,
+        "happiness": 1
+      }
+    },
+    {
+      "id": 12,
+      "name": "Social media",
+      "time": 1,
+      "effects": {
+        "knowledge": 1,
+        "career": 1,
+        "happiness": 2
+      }
+    },
+    {
+        "id":13,
+        "name": "Editing",
+        "time": 2,
+        "effects":{
+            "knowledge":3,
+            "career":1,
+            "happiness":1
+        }
+    }
+  ]
+  
