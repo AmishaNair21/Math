@@ -16,6 +16,8 @@ interface Activity {
   }
 }
 
+
+//todo
 const ActivityList: React.FC = () => {
   const [activities] = useState<Activity[]>(data)
   const [selectedActivities, setSelectedActivities] = useState<Set<number>>(new Set())
@@ -93,6 +95,8 @@ const ActivityList: React.FC = () => {
             </div>
             <h3 className="text-lg font-medium text-cyan-400 mb-2">No activities found</h3>
             <p className="text-cyan-400/70">Start by adding some life decisions to explore.</p>
+            <h3 className="text-lg font-medium text-cyan-400 mb-2">You can add diff activities</h3>
+            <p className="text-cyan-400/70">Make you future better</p>
           </div>
         )}
       </div>
